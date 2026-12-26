@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-adsense-account" content="ca-pub-6811708360115492">
+  <title>New Year 2027</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <main id="app">
+    <section id="intro" class="screen active">
+      <p id="intro-text" class="hint"></p>
+      <button id="open" class="star" type="button"></button>
+    </section>
+    <section id="scene" class="screen">
+      <p id="strike" class="big" aria-live="polite"></p>
+      <p id="ticks" class="ticks" aria-hidden="true"></p>
+    </section>
+    <section id="greeting" class="screen">
+      <h1 id="greeting-title"></h1>
+      <p id="greeting-from" class="from" hidden></p>
+      <p id="wish-label" class="label" hidden></p>
+      <blockquote id="greeting-wish" hidden></blockquote>
+      <div class="actions">
+        <button id="share" type="button"></button>
+        <button id="again" type="button"></button>
+      </div>
+      <p id="toast" class="toast" role="status"></p>
+    </section>
+  </main>
+  <p id="footer" class="footer"></p>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
